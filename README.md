@@ -20,7 +20,7 @@
   "name": "Guillaume",
   "honor": 544,
   "clan": "",
-  "leaderboardPosition": 120754,
+  "leaderboardPosition": 120826,
   "skills": [
     "python",
     "lua",
